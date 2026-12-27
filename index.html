@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>MATH RUSH</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+<div class="menu">
+    <h1>MATH RUSH</h1>
+    <h2>THE FUNCTION ACADEMY</h2>
+    <button onclick="playClickSound(); startGame()">START GAME</button>
+</div>
+<div id="game-screen" style="display: none;">
+    <h2>WELCOME, STUDENT!</h2>
+    <p>Your journey into the world of functions begins here.</p>
+    <div class="game-world">
+        <div class="academy-background">
+            <div class="universty-building">
+                <div class="roof"></div>
+                <div class="building-body">
+                     <div class="window-row">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    </div>
+                    <div class="main-entrance"></div>
+                </div>
+            </div>
+        </div>
+        <p>THE FUNCTION ACADEMY</p>
+        <div class="player-character">
+            <img src="images/academy-wanderer.png" alt="The Academy Wanderer">
+        </div>
+    </div>
+    <h2>LESSON 01:</h2>
+    <h3>WHAT IS A FUNCTION?</h3>
+    <div class="function-machine">
+        <div class="machine-box">
+            <h3>INPUT</h3>
+            <p>Your number</p>
+            </div>
+            <div class="machine-arrow">→</div>
+            <div class="machine-box">
+                <h3>RULE</h3>
+                <p>2x + 3</p>
+                </div>
+                <div class="machine-arrow">→</div>
+                <div class="machine-box">
+                    <h3>OUTPUT</h3>
+                    <p id="machine-output">Waiting...</p>
+                </div>
+            </div>
+    <p>Every input has an output. Let's discover how!</p>
+    <button onclick="startLesson()">ENTER THE LESSON</button>
+</div>
+<div id="lesson-screen" style="display: none;">
+    <h2>LESSON 01</h2>
+    <h1>WHAT IS A FUNCTION?</h1>
+    <p> A function is a rule that connects an input to exactly one output.</p>
+    <p>Think of a vending machine!</p>
+    <p>You put something in, the machine follows a rule, and you get something out.</p>
+    <h3>THE FUNCTION MACHINE</h3>
+    <p>Our machine follows this rule:</p>
+    <h2>f(x) = 2x + 3</h2>
+    <label for="numberInput">Enter a number:</label> 
+    <input type="number" id="numberInput" placeholder="Type a number">
+    <button onclick="calculateFunction()">CALCULATE</button>
+    <p id="result">Your output will appear here.</p>
+    <p id="explanation">The explanation will appear here.</p>
+    <button onclick="goToTest()">GO TO TEST</button>
+</div>
+<div id="quiz-screen" style="display: none;">
+    <div id="question-screen">     
+        <h3>TEST YOUR KNOWLEDGE</h3>
+        <button class="go-menu-button" onclick="goToMenu()">GO TO MENU</button>
+    <div class="timer-display">
+        TIME: <span id="timer">30</span>s
+    </div>
+    <div class="score-display">
+        SCORE: <span id="score">0</span>
+    </div>
+    <div class="health-display">
+        <span class="heart">❤️</span>
+        <span class="heart">❤️</span>
+        <span class="heart">❤️</span>
+    </div>
+    <p id="question-text">If f(x) = 2x + 3, what is f(6)?</p>
+    <input type="text" id="quizInput" placeholder="Your answer">
+    <button id="check-button" onclick="checkAnswer()">CHECK ANSWER</button>
+    <p id="quizResult">Your answer will appear here.</p>
+    <div id="game-over" style="display: none;">
+        <h2>GAME OVER</h2>
+        <p>You have no lives left!</p>
+        <button onclick="restartGame()">TRY AGAIN</button>
+    </div>
+</div>
+<div id="topic-screen" style="display: none;">
+    <h2 id="topic-title">DOMAIN AND CODOMAIN</h2>
+    <button class="go-menu-button" onclick="goToMenu()">GO TO MENU</button>
+    <div id="topic-description">
+        <div class="topic-card">
+            <h3>DOMAIN</h3>
+            <p>The domain is the set of all possible input values of a function.</p>
+            </div>
+            <div class="topic-card">
+                <h3>CODOMAIN</h3>
+                <p>The codomain is the set of values that the funvtion can map its inputs to.</p>
+            </div>
+            <div class="topic-example">
+                <h3>EXAMPLE</h3>
+                <p>f: A→B</p>
+                <p>A = {1, 2, 3}</p>
+                <p>B = {2, 4, 6, 8}</p>
+                <p>Domain: {1, 2, 3}</p>
+                <p>Codomain: {2, 4, 6, 8}</p>
+                </div>
+                </div>
+                <button onclick="continueQuiz()">GOT IT!</button>
+            </div>
+    <script src="script.js"></script>
+     </body>
+     </html>
